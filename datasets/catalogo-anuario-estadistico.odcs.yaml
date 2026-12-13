@@ -1,0 +1,82 @@
+apiVersion: v3.2.0
+kind: DataContract
+id: catalogo-anuario-estadistico-v1
+name: Catálogo del Anuario Estadístico Municipal de La Paz
+version: 1.0.0
+status: active
+domain: estadisticas-municipales
+dataProduct: anuario-estadistico-lapaz
+schema:
+  - name: catalogo_anuario
+    physicalType: json
+    description: Índice maestro de las 60 series estadísticas activas publicadas por el Portal Estadístico del GAMLP.
+    properties:
+      - name: dab_id
+        logicalType: integer
+        required: true
+        primaryKey: true
+        description: Identificador único de la serie en el Portal Estadístico del GAMLP.
+        quality:
+          - type: library
+            metric: min
+            mustBeGreaterOrEqualTo: 1
+      - name: dab_titulo
+        logicalType: string
+        required: true
+        description: Título oficial del cuadro estadístico y su rango temporal.
+      - name: dab_resumen
+        logicalType: string
+        required: false
+        description: Resumen descriptivo del indicador o cuadro estadístico.
+      - name: dab_fecha_registro
+        logicalType: datetime
+        required: true
+        description: Marca temporal UTC (ISO 8601) de registro inicial en el portal.
+      - name: dab_fecha_actualizacion
+        logicalType: datetime
+        required: true
+        description: Marca temporal UTC (ISO 8601) de última actualización en el portal.
+      - name: dab_estado
+        logicalType: string
+        required: true
+        description: Código de estado del registro en el catálogo (A = Activo).
+      - name: dab_nombre_archivo
+        logicalType: string
+        required: true
+        description: Nombre del archivo CSV original siguiendo la codificación jerárquica del Anuario.
+      - name: dab_fuente
+        logicalType: string
+        required: true
+        description: Entidad o dependencia municipal declarada como fuente productora del dato.
+      - name: dab_frecuencia_actualizacion
+        logicalType: string
+        required: true
+        description: Frecuencia declarada de actualización (Anual).
+      - name: dab_version
+        logicalType: string
+        required: false
+        description: Versión declarada del archivo publicado (ej. 1.0 o nulo).
+      - name: dab_dac_id
+        logicalType: integer
+        required: true
+        description: Código numérico de categoría temática asignada (1 a 9).
+        quality:
+          - type: library
+            metric: min
+            mustBeGreaterOrEqualTo: 1
+          - type: library
+            metric: max
+            mustBeLessOrEqualTo: 9
+      - name: dab_anr_id
+        logicalType: integer
+        required: true
+        description: Identificador de la edición del Anuario Estadístico de referencia.
+        quality:
+          - type: library
+            metric: min
+            mustBeGreaterOrEqualTo: 1
+slaProperties:
+  - property: freshness
+    value: P3M
+    unit: ISO8601
+    description: Sincronización trimestral automatizada mediante GitHub Actions (1 de enero, abril, julio y octubre).
