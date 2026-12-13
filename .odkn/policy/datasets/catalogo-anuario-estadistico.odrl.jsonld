@@ -1,0 +1,37 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/odrl.jsonld",
+    {
+      "dpv": "https://w3id.org/dpv#"
+    }
+  ],
+  "@type": "Offer",
+  "uid": "https://github.com/andres-chirinos/datos-abiertos-lapaz/policies/catalogo-anuario-estadistico-l0",
+  "target": "https://www.kaggle.com/datasets/sociest/datos-abiertos-lapaz",
+  "assigner": "https://lapaz.bo/",
+  "permission": [
+    {
+      "action": "read",
+      "duty": [
+        {
+          "action": "attribute",
+          "attributedParty": "https://lapaz.bo/"
+        }
+      ]
+    },
+    {
+      "action": "aggregate",
+      "duty": [
+        {
+          "action": "attribute",
+          "attributedParty": "https://lapaz.bo/"
+        }
+      ]
+    }
+  ],
+  "prohibition": [
+    {
+      "action": "dpv:ReIdentification"
+    }
+  ]
+}

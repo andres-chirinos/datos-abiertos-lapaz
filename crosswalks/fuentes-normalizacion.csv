@@ -1,0 +1,38 @@
+source_code,target_code,valid_from,valid_to,cardinality,weight,rule_ref
+Empresa Municipal de Asfaltos y Vías,GAMLP-EMAVIAS,2023-09-20,,1:1,,/rules/normalizacion-fuentes-gamlp.md
+"Empresa Municipal de Áreas Verdes, Parques y Forestación",GAMLP-EMAVERDE,2023-09-20,,1:1,,/rules/normalizacion-fuentes-gamlp.md
+Fuente: Sistema de Regulación y Supervisión Municipal,GAMLP-SIREMU,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Instituto Nacional de Estadística,INE,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+"Instituto Nacional de Estadística - Censo Nacional de Población y Vivienda 1992 Y 2001 - Secretaría Municipal de Planificación, Encuesta Municipal ODS 2018",INE,2023-09-20,,M:N,0.50,/rules/normalizacion-fuentes-gamlp.md
+"Instituto Nacional de Estadística - Censo Nacional de Población y Vivienda 1992 Y 2001 - Secretaría Municipal de Planificación, Encuesta Municipal ODS 2018",GAMLP-SMP,2023-09-20,,M:N,0.50,/rules/normalizacion-fuentes-gamlp.md
+"Instituto Nacional de Estadística - Censo Nacional de Población y Vivienda 2001, Secretaría Municipal de Planificación - Encuesta Municipal ODS – 2018",INE,2023-09-20,,M:N,0.50,/rules/normalizacion-fuentes-gamlp.md
+"Instituto Nacional de Estadística - Censo Nacional de Población y Vivienda 2001, Secretaría Municipal de Planificación - Encuesta Municipal ODS – 2018",GAMLP-SMP,2023-09-20,,M:N,0.50,/rules/normalizacion-fuentes-gamlp.md
+"Instituto Nacional de Estadística - UDAPE en base a datos del INE (Encuesta de Presupuestos Familiares 1990, Encuesta de EVI-FIS 1997, Encuesta de Hogares Programa Medición de Condiciones de Vida)",INE,2023-09-20,,M:N,0.50,/rules/normalizacion-fuentes-gamlp.md
+"Instituto Nacional de Estadística - UDAPE en base a datos del INE (Encuesta de Presupuestos Familiares 1990, Encuesta de EVI-FIS 1997, Encuesta de Hogares Programa Medición de Condiciones de Vida)",UDAPE,2023-09-20,,M:N,0.50,/rules/normalizacion-fuentes-gamlp.md
+Secretaria Municipal de Planificación,GAMLP-SMP,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Culturas y Turismo - Dirección de Turismo,GAMLP-SMCT,2023-09-20,,1:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Desarrollo Económico - Dirección de Actividades Económicas y Mercados,GAMLP-SMDE,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Desarrollo Económico - Dirección de Mercados y Comercio en Vías Públicas - Base de Datos SIGAE,GAMLP-SMDE,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Educación y Desarrollo Social - Dirección de Educación,GAMLP-SMEDS,2023-09-20,,1:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Gestión Ambiental y Energías Renovables,GAMLP-SMGAER,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Gestión Ambiental y Energías Renovables - Dirección de Prevención y Control Ambiental,GAMLP-SMGAER,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Gestión Integral de Riesgos - Laboratorio de Suelos y Materiales,GAMLP-SMGIR,2023-09-20,,1:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Infraestructura Pública - Dirección de Mantenimiento,GAMLP-SMIP,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Infraestructura Pública - Plan Integral de Barrios,GAMLP-SMIP,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Movilidad y Seguridad Ciudadana - Dirección de Seguridad Ciudadana,GAMLP-SMMSC,2023-09-20,,1:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Planificación  - Dirección de Política Urbana y Territorial - Base de datos SITV2,GAMLP-SMP,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Planificación - Dirección de Administración y Control Territorial,GAMLP-SMP,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Planificación - Dirección de Análisis y Políticas - Encuesta Municipal ODS 2018,GAMLP-SMP,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+"Secretaría Municipal de Planificación - Dirección de Investigación, Información y Estadísticas Municipales",GAMLP-SMP,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+"Secretaría Municipal de Planificación - Dirección de Investigación, Información y Estadísticas Municipales - Encuesta Municipal SISMA 2011, 2012, 2014 y 2016",GAMLP-SMP,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+"Secretaría Municipal de Planificación - Dirección de Investigación, Información y Estadísticas Municipales - Línea Base Histórica de Inversión Municipal",GAMLP-SMP,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Planificación - Dirección de Política Urbana y Territorial,GAMLP-SMP,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Planificación - Dirección de Política Urbana y Territorial - Base de datos SIT V2 - SERCAT V2,GAMLP-SMP,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+"Secretaría Municipal de Planificación e Instituto Nacional de Estadística - Censo Nacional de Población y Vivienda 1992, 2001",GAMLP-SMP,2023-09-20,,M:N,0.50,/rules/normalizacion-fuentes-gamlp.md
+"Secretaría Municipal de Planificación e Instituto Nacional de Estadística - Censo Nacional de Población y Vivienda 1992, 2001",INE,2023-09-20,,M:N,0.50,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Salud y Deportes - Laboratorio de Alimentos y Bebidas,GAMLP-SMSD,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Secretaría Municipal de Salud y Deportes – Dirección de Deportes,GAMLP-SMSD,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Sistema de Regulación y Supervisión Municipal,GAMLP-SIREMU,2023-09-20,,N:1,,/rules/normalizacion-fuentes-gamlp.md
+Subalcaldías,GAMLP-SUBALCALDIAS,2023-09-20,,1:1,,/rules/normalizacion-fuentes-gamlp.md
+Unidad de Análisis de Políticas Sociales y Económicas - Instituto Nacional de Estadística,UDAPE,2023-09-20,,M:N,0.50,/rules/normalizacion-fuentes-gamlp.md
+Unidad de Análisis de Políticas Sociales y Económicas - Instituto Nacional de Estadística,INE,2023-09-20,,M:N,0.50,/rules/normalizacion-fuentes-gamlp.md

@@ -1,0 +1,10 @@
+code,label,parent_code,valid_from,valid_to,notes
+1,"Población, Pobreza y Economía",,2023-09-20,,"Etiqueta inferida de 11 series (dab_id 2-12) en examples/response.json: demografía, dependencia, pobreza, NBI, ocupación, PIB, mercados y gremiales."
+2,"Salud, Nutrición y Deportes",,2023-09-20,,"Etiqueta inferida de 3 series (dab_id 37, 42, 61) en examples/response.json: control de alimentos y bebidas, deporte recreativo y seguimiento nutricional."
+3,"Educación y Alimentación Escolar",,2023-09-20,,"Etiqueta inferida de 4 series (dab_id 13-16) en examples/response.json: cobertura y percepción del desayuno escolar municipal."
+4,"Catastro y Administración Territorial",,2023-09-20,,"Etiqueta inferida de 8 series catastrales y de permisos (dab_id 22-25, 33-36); incluye anomalía aguas arriba dab_id=59 (residuos sólidos, ver /rules/clasificacion-anomala-dab59.md)."
+5,"Infraestructura, Vialidad y Espacio Público",,2023-09-20,,"Etiqueta inferida de 8 series (dab_id 30-32, 38-41, 50) en examples/response.json: laboratorio de suelos, Plan Integral de Barrios, trazos viales, bacheo/asfaltado y equipamientos EMAVERDE."
+6,"Seguridad Ciudadana y Alumbrado Público",,2023-09-20,,"Etiqueta inferida de 9 series (dab_id 17-21, 26-29) en examples/response.json: estaciones integrales y módulos policiales y luminarias municipales."
+7,"Culturas y Turismo",,2023-09-20,,"Etiqueta inferida de 6 series (dab_id 49, 51-55) en examples/response.json: museos municipales, bibliotecas municipales y miradores turísticos."
+8,"Calidad del Aire y Monitoreo Ambiental",,2023-09-20,,"Etiqueta inferida de 4 series (dab_id 44-47) en examples/response.json: concentraciones de PM10, O3 y NO2 por estación de monitoreo."
+9,"Gestión de Residuos Sólidos",,2023-09-20,,"Etiqueta inferida de 6 series (dab_id 43, 48, 56-58, 60) en examples/response.json; temáticamente corresponde también dab_id=59 (asignado a 4 en origen, ver /rules/clasificacion-anomala-dab59.md)."

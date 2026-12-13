@@ -1,0 +1,110 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "primaryKey": "dab_id",
+  "missingValues": [""],
+  "fields": [
+    {
+      "name": "dab_id",
+      "type": "integer",
+      "description": "Identificador único de la serie descargada como data/datasets/{dab_id}.csv.",
+      "constraints": {
+        "required": true,
+        "unique": true,
+        "minimum": 1
+      }
+    },
+    {
+      "name": "dab_titulo",
+      "type": "string",
+      "description": "Título del cuadro temático incluido en el inventario de series del Anuario.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dab_resumen",
+      "type": "string",
+      "description": "Nota resumida publicada junto a la serie temática en el portal del GAMLP.",
+      "constraints": {
+        "required": false
+      }
+    },
+    {
+      "name": "dab_fecha_registro",
+      "type": "datetime",
+      "description": "Marca temporal UTC de registro inicial de la serie en el portal.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dab_fecha_actualizacion",
+      "type": "datetime",
+      "description": "Marca temporal UTC de última modificación de la serie en el portal.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dab_estado",
+      "type": "string",
+      "description": "Indicador de vigencia de la serie en el inventario (A = Activo).",
+      "constraints": {
+        "required": true,
+        "enum": ["A"]
+      }
+    },
+    {
+      "name": "dab_nombre_archivo",
+      "type": "string",
+      "description": "Nombre del archivo CSV original del cuadro en el Anuario Estadístico.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dab_fuente",
+      "type": "string",
+      "description": "Texto original de la entidad o dependencia productora de la serie.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dab_frecuencia_actualizacion",
+      "type": "string",
+      "description": "Periodicidad de actualización declarada para la serie temática.",
+      "constraints": {
+        "required": true,
+        "enum": ["Anual"]
+      }
+    },
+    {
+      "name": "dab_version",
+      "type": "string",
+      "description": "Etiqueta de versión de la serie descargable; opcional/nula en 20 de 60 series.",
+      "constraints": {
+        "required": false
+      }
+    },
+    {
+      "name": "dab_dac_id",
+      "type": "integer",
+      "description": "Código entero de categoría temática asignado a la serie (1 a 9).",
+      "constraints": {
+        "required": true,
+        "minimum": 1,
+        "maximum": 9
+      }
+    },
+    {
+      "name": "dab_anr_id",
+      "type": "integer",
+      "description": "Identificador entero del Anuario Estadístico al que pertenece la serie.",
+      "constraints": {
+        "required": true,
+        "minimum": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "primaryKey": "dab_id",
+  "missingValues": [""],
+  "fields": [
+    {
+      "name": "dab_id",
+      "type": "integer",
+      "description": "Identificador único de la serie estadística en el Portal Estadístico del GAMLP.",
+      "constraints": {
+        "required": true,
+        "unique": true,
+        "minimum": 1
+      }
+    },
+    {
+      "name": "dab_titulo",
+      "type": "string",
+      "description": "Título oficial del cuadro estadístico y años cubiertos.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dab_resumen",
+      "type": "string",
+      "description": "Resumen descriptivo de la tendencia o alcance del cuadro estadístico.",
+      "constraints": {
+        "required": false
+      }
+    },
+    {
+      "name": "dab_fecha_registro",
+      "type": "datetime",
+      "description": "Fecha y hora UTC (ISO 8601) de alta del registro en el catálogo.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dab_fecha_actualizacion",
+      "type": "datetime",
+      "description": "Fecha y hora UTC (ISO 8601) de última actualización del registro.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dab_estado",
+      "type": "string",
+      "description": "Estado del registro en el catálogo municipal (A = Activo).",
+      "constraints": {
+        "required": true,
+        "enum": ["A"]
+      }
+    },
+    {
+      "name": "dab_nombre_archivo",
+      "type": "string",
+      "description": "Nombre del archivo CSV fuente según la codificación jerárquica del Anuario Estadístico.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dab_fuente",
+      "type": "string",
+      "description": "Cadena textual de la institución o secretaría municipal fuente del cuadro.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dab_frecuencia_actualizacion",
+      "type": "string",
+      "description": "Frecuencia declarada de actualización del cuadro estadístico.",
+      "constraints": {
+        "required": true,
+        "enum": ["Anual"]
+      }
+    },
+    {
+      "name": "dab_version",
+      "type": "string",
+      "description": "Versión textual declarada del archivo publicado; puede ser nula/vacía.",
+      "constraints": {
+        "required": false
+      }
+    },
+    {
+      "name": "dab_dac_id",
+      "type": "integer",
+      "description": "Código entero de categoría temática del catálogo (1 a 9).",
+      "constraints": {
+        "required": true,
+        "minimum": 1,
+        "maximum": 9
+      }
+    },
+    {
+      "name": "dab_anr_id",
+      "type": "integer",
+      "description": "Identificador entero de la edición del Anuario Estadístico Municipal.",
+      "constraints": {
+        "required": true,
+        "minimum": 1
+      }
+    }
+  ]
+}

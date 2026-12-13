@@ -1,0 +1,8 @@
+name: crosswalk-fuentes-anuario-lapaz
+title: Crosswalk de Normalización de Fuentes Institucionales (Anuario Estadístico de La Paz)
+resources:
+  - name: fuentes_normalizacion
+    path: fuentes-normalizacion.csv
+    format: csv
+    mediatype: text/csv
+    schema: fuentes-normalizacion.schema.json

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/series-anuario-estadistico",
+  "resources": [
+    {
+      "id": "series-inventario-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/series-anuario-estadistico.csv",
+      "contract_ref": "datasets/series-anuario-estadistico.schema.json",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "select",
+        "filter"
+      ],
+      "max_bytes_hint": 1048576
+    }
+  ]
+}

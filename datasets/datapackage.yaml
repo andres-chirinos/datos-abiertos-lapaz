@@ -1,0 +1,13 @@
+name: datos-abiertos-lapaz-anuario
+title: Anuario Estadístico Municipal de La Paz — Catálogo e Inventario de Series
+resources:
+  - name: catalogo_anuario
+    path: series-anuario-estadistico.csv
+    format: csv
+    mediatype: text/csv
+    schema: catalogo-anuario-estadistico.schema.json
+  - name: series_anuario_inventario
+    path: series-anuario-estadistico.csv
+    format: csv
+    mediatype: text/csv
+    schema: series-anuario-estadistico.schema.json

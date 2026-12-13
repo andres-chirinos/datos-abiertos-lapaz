@@ -1,0 +1,17 @@
+code,label,parent_code,valid_from,valid_to,notes
+GAMLP,Gobierno Autónomo Municipal de La Paz,,2023-09-20,,Entidad matriz municipal que agrupa secretarías municipales, empresas municipales, entidades desconcentradas y subalcaldías.
+GAMLP-EMAVIAS,Empresa Municipal de Asfaltos y Vías,GAMLP,2023-09-20,,Empresa municipal productora de series de vías empedradas, bacheo y recapeo (EMAVIAS).
+GAMLP-EMAVERDE,"Empresa Municipal de Áreas Verdes, Parques y Forestación",GAMLP,2023-09-20,,Empresa municipal productora de series de equipamientos recreativos y ornamentales (EMAVERDE).
+GAMLP-SIREMU,Sistema de Regulación y Supervisión Municipal,GAMLP,2023-09-20,,Entidad desconcentrada municipal productora de series de gestión y transporte de residuos sólidos (SIREMU).
+GAMLP-SMCT,Secretaría Municipal de Culturas y Turismo,GAMLP,2023-09-20,,Incluye la Dirección de Turismo (museos, bibliotecas y miradores turísticos).
+GAMLP-SMDE,Secretaría Municipal de Desarrollo Económico,GAMLP,2023-09-20,,Incluye la Dirección de Actividades Económicas y Mercados y la Dirección de Mercados y Comercio en Vías Públicas (SIGAE).
+GAMLP-SMEDS,Secretaría Municipal de Educación y Desarrollo Social,GAMLP,2023-09-20,,Incluye la Dirección de Educación (seguimiento nutricional escolar).
+GAMLP-SMGAER,Secretaría Municipal de Gestión Ambiental y Energías Renovables,GAMLP,2023-09-20,,Incluye la Dirección de Prevención y Control Ambiental (calidad del aire y reciclaje escolar).
+GAMLP-SMGIR,Secretaría Municipal de Gestión Integral de Riesgos,GAMLP,2023-09-20,,Incluye el Laboratorio de Suelos y Materiales.
+GAMLP-SMIP,Secretaría Municipal de Infraestructura Pública,GAMLP,2023-09-20,,Incluye la Dirección de Mantenimiento y el Plan Integral de Barrios.
+GAMLP-SMMSC,Secretaría Municipal de Movilidad y Seguridad Ciudadana,GAMLP,2023-09-20,,Incluye la Dirección de Seguridad Ciudadana (estaciones integrales y módulos policiales).
+GAMLP-SMP,Secretaría Municipal de Planificación,GAMLP,2023-09-20,,"Incluye Dirección de Administración y Control Territorial, Dirección de Análisis y Políticas, Dirección de Investigación, Información y Estadísticas Municipales (SISMA, Línea Base) y Dirección de Política Urbana y Territorial (SIT V2, SERCAT V2)."
+GAMLP-SMSD,Secretaría Municipal de Salud y Deportes,GAMLP,2023-09-20,,Incluye la Dirección de Deportes y el Laboratorio de Alimentos y Bebidas.
+GAMLP-SUBALCALDIAS,Subalcaldías,GAMLP,2023-09-20,,Administraciones territoriales macrodistritales del GAMLP (asfaltos y bacheos).
+INE,Instituto Nacional de Estadística,,2023-09-20,,Entidad nacional estadística de Bolivia (PIB, censos 1992/2001 y series coautoradas con GAMLP-SMP y UDAPE).
+UDAPE,Unidad de Análisis de Políticas Sociales y Económicas,,2023-09-20,,Entidad nacional de análisis económico y social de Bolivia (series de pobreza coautoradas con INE).

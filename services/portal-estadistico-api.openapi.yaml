@@ -1,0 +1,131 @@
+openapi: 3.1.0
+info:
+  title: API Proxy del Portal Estadístico Municipal de La Paz (GAMLP)
+  version: 1.0.0
+  description: >-
+    Contrato OpenAPI 3.1.0 de los endpoints proxy públicos del Portal Estadístico
+    del Gobierno Autónomo Municipal de La Paz (GAMLP), utilizados por el pipeline
+    de extracción en notebooks/extract.ipynb. Nota operativa: el servidor presenta
+    una cadena TLS que requiere verificación deshabilitada (verify=False) en los
+    clientes Python actuales.
+  license:
+    name: CC-BY-4.0
+servers:
+  - url: https://sitservicios.lapaz.bo
+paths:
+  /proxy2.jsp:
+    post:
+      summary: Obtiene el catálogo completo de series del Anuario Estadístico Municipal
+      description: >-
+        Reenvía una solicitud POST al servicio interno
+        http://gmlpsr00036:8081/dato-abierto/anuario y retorna el arreglo JSON
+        con los metadatos de las 60 series activas del Anuario Estadístico.
+      operationId: listCatalogoAnuario
+      parameters:
+        - name: url
+          in: query
+          required: true
+          description: URL interna destino del servicio de catálogo de datos abiertos.
+          schema:
+            type: string
+            const: http://gmlpsr00036:8081/dato-abierto/anuario
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              example: {}
+      responses:
+        "200":
+          description: Arreglo JSON con los registros del catálogo del Anuario Estadístico Municipal
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  required:
+                    - dab_id
+                    - dab_titulo
+                    - dab_resumen
+                    - dab_fecha_registro
+                    - dab_fecha_actualizacion
+                    - dab_estado
+                    - dab_nombre_archivo
+                    - dab_fuente
+                    - dab_frecuencia_actualizacion
+                    - dab_version
+                    - dab_dac_id
+                    - dab_anr_id
+                  properties:
+                    dab_id:
+                      type: integer
+                      minimum: 1
+                      description: Identificador único de la serie en el portal del GAMLP.
+                    dab_titulo:
+                      type: string
+                      description: Título descriptivo del cuadro estadístico y su cobertura temporal.
+                    dab_resumen:
+                      type: string
+                      description: Resumen analítico breve de los hallazgos del cuadro estadístico.
+                    dab_fecha_registro:
+                      type: string
+                      format: date-time
+                      description: Marca temporal UTC (ISO 8601) de registro inicial en el portal.
+                    dab_fecha_actualizacion:
+                      type: string
+                      format: date-time
+                      description: Marca temporal UTC (ISO 8601) de la última actualización registrada.
+                    dab_estado:
+                      type: string
+                      enum: ["A"]
+                      description: Código de estado del registro en el catálogo (A = Activo).
+                    dab_nombre_archivo:
+                      type: string
+                      description: Nombre del archivo CSV origen siguiendo la numeración jerárquica del Anuario.
+                    dab_fuente:
+                      type: string
+                      description: Nombre textual de la entidad o secretaría municipal productora del dato.
+                    dab_frecuencia_actualizacion:
+                      type: string
+                      enum: ["Anual"]
+                      description: Periodicidad declarada de actualización de la serie.
+                    dab_version:
+                      type: ["string", "null"]
+                      description: Etiqueta de versión del archivo publicado (ej. "1.0" o null).
+                    dab_dac_id:
+                      type: integer
+                      minimum: 1
+                      maximum: 9
+                      description: Identificador numérico de categoría temática (1 a 9).
+                    dab_anr_id:
+                      type: integer
+                      minimum: 1
+                      description: Identificador de la edición del Anuario Estadístico de referencia.
+    get:
+      summary: Descarga una serie temática individual en formato CSV por dab_id
+      description: >-
+        Reenvía una solicitud GET al servicio interno
+        http://gmlpsr00036:8081/dato-abierto/download/{dab_id}&494399419 para
+        descargar el archivo CSV correspondiente a una serie específica del catálogo.
+      operationId: downloadSerieCsv
+      parameters:
+        - name: url
+          in: query
+          required: true
+          description: >-
+            URL interna de descarga con el identificador dab_id y el sufijo
+            fijo &494399419 observado en el portal del GAMLP.
+          schema:
+            type: string
+            pattern: "^http://gmlpsr00036:8081/dato-abierto/download/[0-9]+&494399419$"
+          example: "http://gmlpsr00036:8081/dato-abierto/download/61&494399419"
+      responses:
+        "200":
+          description: Contenido tabular CSV de la serie estadística solicitada
+          content:
+            text/csv:
+              schema:
+                type: string
