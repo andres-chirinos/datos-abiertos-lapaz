@@ -31,6 +31,18 @@ Este repositorio mantiene un bundle autoexplicativo conforme a **OKF v0.3** y **
 
 El punto de entrada normativo del catálogo es [`index.md`](index.md) y su bitácora cronológica vive en [`log.md`](log.md).
 
+| Directorio | Plano / Capa ODKN | Contenido |
+| :--- | :--- | :--- |
+| [`datasets/`](datasets/index.md) | Plano 0 y 1 | Catálogo maestro del Anuario Estadístico, inventario de 60 series CSV, `datapackage.yaml`, Table Schema 2.0 y contrato ODCS v3.2.0. |
+| [`classifications/`](classifications/index.md) | Plano 0 y 1 | Listas controladas de categorías temáticas (`dab_dac_id`) y fuentes institucionales (`GAMLP`, `INE`, `UDAPE`). |
+| [`crosswalks/`](crosswalks/index.md) | Plano 0 y 1 | Tabla de normalización de las 33 variantes crudas de `dab_fuente` hacia códigos institucionales canónicos. |
+| [`variables/`](variables/index.md) | Plano 1 | Variables semánticas Contract-First DRY enlazadas a `datasets/datapackage.yaml` e indexadas con `odkn schema-index`. |
+| [`concepts/`](concepts/index.md) | Plano 1 | Taxonomía SKOS del Anuario Estadístico Municipal de La Paz. |
+| [`services/`](services/index.md) | Plano 0 y 1 | Especificación OpenAPI 3.1.0 del proxy HTTP del Portal Estadístico GAMLP. |
+| [`computations/`](computations/index.md) | Plano 1 | `Attested Computation` del flujo ETL reproducible y verificación SHA-256. |
+| [`rules/`](rules/index.md) | Plano 1 | Reglas metodológicas (`normalizacion-fuentes-gamlp` y `clasificacion-anomala-dab59`). |
+| `.odkn/access/` y `.odkn/policy/` | Capas 2 y 3 | Descriptores de acceso (`tabular-descriptor`, `data-service`) y hints de gobernanza ODRL 2.2 / `TLP:CLEAR` (`authoritative: false`). |
+
 ## Pipeline ETL Automatizado
 
 El flujo de GitHub Actions (`.github/workflows/pipeline.yml`) se ejecuta cada trimestre (`0 0 1 1,4,7,10 *`) o de forma manual (`workflow_dispatch`):
