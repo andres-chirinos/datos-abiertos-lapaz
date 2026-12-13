@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/catalogo-anuario-estadistico",
+  "authoritative": false,
+  "access_tier_hint": "L0",
+  "client_guardrails": {
+    "allow_external_llm_context": true,
+    "has_personal_data": false
+  },
+  "odrl_policy_ref": {
+    "path": ".odkn/policy/datasets/catalogo-anuario-estadistico.odrl.jsonld",
+    "sha256": "26485d035e8cc47325d184f32a5d34ae509c36b08efaaf7b7724199cda513f6f"
+  }
+}

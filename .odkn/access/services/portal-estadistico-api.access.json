@@ -1,0 +1,26 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "services/portal-estadistico-api",
+  "resources": [
+    {
+      "id": "gamlp-portal-proxy-api",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp",
+      "conforms_to": "openapi-rest:3.1",
+      "resource_selector": "dato-abierto/anuario",
+      "supported_formats": [
+        "application/json",
+        "text/csv"
+      ],
+      "capabilities": [
+        "catalog-listing",
+        "dataset-download",
+        "format-negotiation"
+      ],
+      "contract_ref": "services/portal-estadistico-api.openapi.yaml",
+      "max_bytes_hint": 10485760,
+      "read_only": true,
+      "connector_id": "http-openapi-client"
+    }
+  ]
+}

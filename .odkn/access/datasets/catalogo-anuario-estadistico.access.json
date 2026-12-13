@@ -1,0 +1,26 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/catalogo-anuario-estadistico",
+  "resources": [
+    {
+      "id": "catalogo-snapshot-json",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "examples/response.json",
+      "contract_ref": "datasets/catalogo-anuario-estadistico.odcs.yaml",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "select",
+        "filter"
+      ],
+      "max_bytes_hint": 1048576
+    },
+    {
+      "id": "catalogo-kaggle-parquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://www.kaggle.com/datasets/sociest/datos-abiertos-lapaz",
+      "contract_ref": "datasets/catalogo-anuario-estadistico.odcs.yaml",
+      "connector_id": "kagglehub-dataset",
+      "max_bytes_hint": 52428800
+    }
+  ]
+}
