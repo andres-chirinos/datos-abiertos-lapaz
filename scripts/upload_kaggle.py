@@ -9,8 +9,8 @@ Soporta dos tipos de autenticación:
 
 Uso:
   python scripts/upload_kaggle.py \\
-      --input-dir output/parquet \\
-      --kaggle-id andreschirinos/seprec \\
+      --input-dir data \\
+      --kaggle-id sociest/datos-abiertos-lapaz \\
       --version-message "Automatic Upload"
 
 Variables de entorno (desde .env o entorno del sistema):
@@ -118,9 +118,11 @@ def publish(input_dir: Path, kaggle_id: str, version_message: str) -> None:
     with tempfile.TemporaryDirectory(prefix="kaggle-upload-") as tmp:
         upload_dir = Path(tmp)
         for item in input_dir.iterdir():
+            if item.name == ".gitkeep":
+                continue
             dest = upload_dir / item.name
             if item.is_dir():
-                shutil.copytree(item, dest)
+                shutil.copytree(item, dest, ignore=shutil.ignore_patterns(".gitkeep"))
             else:
                 shutil.copy2(item, dest)
 
@@ -154,13 +156,13 @@ def parse_args() -> argparse.Namespace:
         "--input-dir",
         type=Path,
         default=Path("data"),
-        help="Directorio a subir. Default: output",
+        help="Directorio a subir. Default: data",
     )
     parser.add_argument(
         "--kaggle-id",
         type=str,
         default=None,
-        help="ID del dataset en Kaggle (ej: andreschirinos/seprec). "
+        help="ID del dataset en Kaggle (ej: sociest/datos-abiertos-lapaz). "
              "Si no se especifica, se lee de dataset-metadata.json.",
     )
     parser.add_argument(
