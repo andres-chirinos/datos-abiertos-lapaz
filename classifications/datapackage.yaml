@@ -1,0 +1,13 @@
+name: clasificaciones-anuario-estadistico-lapaz
+title: Clasificaciones del Anuario Estadístico Municipal de La Paz (GAMLP)
+resources:
+  - name: categorias_tematicas
+    path: categorias-tematicas.csv
+    format: csv
+    mediatype: text/csv
+    schema: categorias-tematicas.schema.json
+  - name: fuentes_institucionales
+    path: fuentes-institucionales.csv
+    format: csv
+    mediatype: text/csv
+    schema: fuentes-institucionales.schema.json
