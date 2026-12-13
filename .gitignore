@@ -2,4 +2,6 @@ data/**
 !data/.gitkeep
 output/**
 !output/.gitkeep
+__pycache__/
+*.py[cod]
 .env

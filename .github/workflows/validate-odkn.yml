@@ -1,0 +1,55 @@
+name: Validar ODKN y OKF
+
+permissions:
+  contents: read
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar ODKN CLI
+        run: |
+          python -m pip install --upgrade pip
+          pip install "git+https://github.com/andres-chirinos/odkn.git#subdirectory=usecases/odkn/python"
+
+      - name: Verificar hashes SHA-256 y byte_size locales
+        run: python scripts/verify_odkn_hashes.py
+
+      - name: Validar bundle ODKN v0.4 (modo estricto)
+        run: |
+          OUT="$(odkn validate . --strict --check-crosswalk --json)"
+          echo "$OUT"
+          test "$OUT" = "[]"
+
+      - name: Validar crosswalks ODKN (modo estricto)
+        run: |
+          OUT="$(odkn check-crosswalk . --strict --json)"
+          echo "$OUT"
+          test "$OUT" = "[]"
+
+      - name: Verificar sincronización de variables/index.md
+        run: odkn schema-index . --check
+
+      - name: Verificar perfil de confianza discovery
+        run: odkn verify . --all --min-trust discovery --json
+
+      - name: Validar conformidad OKF v0.3 (modo estricto)
+        run: |
+          rm -rf /tmp/odkn-spec
+          git clone --depth 1 https://github.com/andres-chirinos/odkn.git /tmp/odkn-spec
+          python /tmp/odkn-spec/skills/okf-generate/scripts/validate.py --strict .
